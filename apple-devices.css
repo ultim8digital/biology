@@ -30,3 +30,10 @@ body:not(.type-game) .hero-art .app-frame[data-device="iPhone Duo"] {
 @media (min-width: 861px) {
   .screen-grid:has(.duo-wide) {grid-template-columns: minmax(0,1fr) minmax(0,1.7fr) minmax(0,1fr)}
 }
+
+/* Fit both portrait screens within the gallery height, including the tab bar. */
+.screen-grid:has(.duo-wide) .screen-tile:not(.duo-wide) .screen-trigger > img {
+  width: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
